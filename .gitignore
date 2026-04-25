@@ -1,0 +1,87 @@
+# =========================
+# Unity generated folders
+# =========================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+
+# MemoryCaptures (Unity profiler)
+MemoryCaptures/
+
+# =========================
+# IDE files
+# =========================
+
+# Visual Studio
+.vs/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# VS Code
+.vscode/
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# =========================
+# OS generated files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Unity cache & artifacts
+# =========================
+*.apk
+*.aab
+*.unitypackage
+
+# Crash reports
+sysinfo.txt
+
+# =========================
+# Addressables / Asset Bundles
+# =========================
+Assets/AddressableAssetsData/*/*.bin*
+Assets/StreamingAssets/aa.meta
+Assets/StreamingAssets/aa/*
+
+# =========================
+# Generated Lighting Data
+# =========================
+Assets/LightingData.asset
+Assets/LightingData.asset.meta
+
+# =========================
+# Ignore build output
+# =========================
+*.app
+*.exe
+*.ipa
+*.xcodeproj
+
+# =========================
+# Others
+# =========================
+*.log
+*.bak
+*.swp
+*.tmp
+*.orig
